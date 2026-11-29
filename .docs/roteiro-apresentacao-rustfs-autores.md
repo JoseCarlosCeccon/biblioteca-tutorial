@@ -186,10 +186,13 @@ Os testes cobrem:
 
 ```text
 Critérios do UC26: 8 pass, 0 fail
-Suíte completa:    128 pass, 0 fail, 0 todo
+Suíte completa:    143 pass, 0 fail, 9 todo
 Fronteiras:        respeitadas
 TypeScript:        typecheck sem erros
 ```
+
+Os nove testes marcados como `todo` pertencem à atividade do comprovante de
+empréstimo da fase 04 e permanecem fora do escopo do UC26.
 
 ## 9. Encerramento — 30 segundos
 

@@ -50,7 +50,9 @@ Implementar o UC26 descrito em `.docs/atividades/atividade-rustfs.html`: enviar,
 - Observar cada teste recém-ativado falhar pelo motivo esperado antes da implementação correspondente.
 - Rodar os testes do UC26 durante os ciclos vermelho/verde.
 - Ao final, executar a suíte completa, `bun run check-boundaries` e `bun run typecheck` no ambiente indicado pelo projeto.
-- Confirmar 128 testes passando, nenhum `todo` e nenhum teste falhando, ou registrar claramente qualquer impedimento ambiental.
+- Contra a base `saas-evolution/fase04`, confirmar 143 testes passando, 9 `todo`
+  da atividade do comprovante de empréstimo e nenhum teste falhando, ou registrar
+  claramente qualquer impedimento ambiental.
 
 ## Roteiro de apresentação
 

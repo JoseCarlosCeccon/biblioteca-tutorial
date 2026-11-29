@@ -193,7 +193,9 @@ Expected: PASS.
 
 Run: `docker compose -f infra/compose.yaml run --rm --build test`
 
-Expected: 128 PASS, 0 FAIL, 0 TODO.
+Expected contra `saas-evolution/fase04`: 143 PASS, 0 FAIL, 9 TODO. Os nove
+`todo` restantes são da atividade do comprovante de empréstimo e ficam fora do
+escopo do UC26.
 
 - [ ] **Step 4: Criar o roteiro com tempos, falas, arquivos a mostrar e sequência de demonstração**
 
